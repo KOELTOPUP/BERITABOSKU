@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkorNavy: berita olahraga semua cabang</title>
+<meta name="description" content="Portal berita, jadwal, dan skor berbagai cabang olahraga (data demo).">
+<meta property="og:title" content="SkorNavy">
+<meta property="og:description" content="Portal berita olahraga (data demo).">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"SkorNavy","inLanguage":"id"}</script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+<a class="skip" href="#berita">Lewati ke berita</a>
+<header>
+  <a class="logo" href="#/">SkorNavy</a>
+  <nav id="nav" aria-label="Utama"><a href="#berita">Berita</a><a href="#kategori">Cabang</a><a href="#jadwal">Jadwal</a><a href="#populer">Populer</a></nav>
+  <button class="glass" id="searchBtn" aria-label="Cari berita">🔍</button>
+  <button class="glass" id="theme" aria-label="Ganti mode terang atau gelap">◐</button>
+  <button class="glass" id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+  <input id="search" type="search" placeholder="Cari judul berita" aria-label="Cari judul berita" hidden>
+</header>
+<div class="ticker" tabindex="0" aria-label="Berita terbaru (demo)"><div id="ticker">Demo: Garuda FC memimpin klasemen</div></div>
+<p class="demo">Data demo. Semua berita, tim, atlet, dan skor adalah fiktif.</p>
+<noscript><p class="demo">Aktifkan JavaScript untuk melihat daftar berita dan jadwal.</p></noscript>
+<main>
+  <section class="hero">
+    <div class="hero-img"><img id="heroImg" alt="Ilustrasi lapangan sepak bola" width="800" height="500" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Crect width='800' height='500' fill='%23102a52'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='4' opacity='.5'%3E%3Cpath d='M40 40h720v420H40zM400 40v420'/%3E%3Ccircle cx='400' cy='250' r='80'/%3E%3C/g%3E%3C/svg%3E"></div>
+    <div class="hero-text">
+      <p><span class="badge">Breaking</span> Sepak bola, 13 Desember 2026</p>
+      <h1>Garuda FC merebut puncak klasemen</h1>
+      <p>Dua gol di babak kedua membalikkan keadaan pada laga tandang.</p>
+      <button class="btn" data-read="0">Baca selengkapnya</button>
+    </div>
+  </section>
+  <nav id="kategori" class="cats" aria-label="Cabang olahraga"></nav>
+  <div class="layout">
+    <section id="berita">
+      <h2 id="heading">Berita terbaru</h2>
+      <div id="grid" class="grid" aria-live="polite"></div>
+      <button class="btn" id="more">Muat lebih banyak</button>
+    </section>
+    <aside id="populer"><h2>Populer</h2><ol id="popular"></ol></aside>
+  </div>
+  <section id="jadwal"><h2>Jadwal pertandingan (demo)</h2><div id="matches" class="grid"></div></section>
+</main>
+<footer>
+  <p><strong>SkorNavy</strong><br>Berita olahraga dari semua cabang.</p>
+  <nav aria-label="Informasi"><button data-info="about">Tentang kami</button><button data-info="contact">Kontak</button><button data-info="privacy">Kebijakan privasi</button><a href="#kategori">Cabang olahraga</a></nav>
+  <p>© 2026 SkorNavy</p>
+</footer>
+<button class="glass" id="top" aria-label="Kembali ke atas">↑</button>
+<dialog id="modal" data-lenis-prevent><div id="modalBody"></div><form method="dialog"><button class="btn">Tutup</button></form></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/motion@11.13.5/dist/motion.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
